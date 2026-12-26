@@ -1,0 +1,123 @@
+[
+  {
+    "id": 1,
+    "name": "Lưỡi Hổ (Snake Plant)",
+    "category": "Trong nhà",
+    "minPpfd": 20.0,
+    "maxPpfd": 150.0,
+    "minDli": 1.5,
+    "maxDli": 6.0,
+    "wateringDays": 14,
+    "tip": "Chịu bóng tốt, tránh tưới đọng nước ở gốc."
+  },
+  {
+    "id": 2,
+    "name": "Trầu Bà (Pothos)",
+    "category": "Trong nhà",
+    "minPpfd": 40.0,
+    "maxPpfd": 200.0,
+    "minDli": 2.5,
+    "maxDli": 8.0,
+    "wateringDays": 7,
+    "tip": "Ưa ánh sáng tán xạ, lá sẽ mất vân nếu quá tối."
+  },
+  {
+    "id": 3,
+    "name": "Lan Ý (Peace Lily)",
+    "category": "Trong nhà",
+    "minPpfd": 50.0,
+    "maxPpfd": 180.0,
+    "minDli": 3.0,
+    "maxDli": 7.5,
+    "wateringDays": 5,
+    "tip": "Báo hiệu thiếu nước bằng cách rũ lá nhẹ."
+  },
+  {
+    "id": 4,
+    "name": "Lan Hồ Điệp (Phalaenopsis)",
+    "category": "Hoa lan",
+    "minPpfd": 100.0,
+    "maxPpfd": 250.0,
+    "minDli": 4.5,
+    "maxDli": 10.0,
+    "wateringDays": 7,
+    "tip": "Tránh nắng gắt trực tiếp buổi trưa làm cháy lá."
+  },
+  {
+    "id": 5,
+    "name": "Monstera Deliciosa",
+    "category": "Trong nhà / Ban công",
+    "minPpfd": 120.0,
+    "maxPpfd": 350.0,
+    "minDli": 5.5,
+    "maxDli": 14.0,
+    "wateringDays": 7,
+    "tip": "Cần sáng mạnh để lá xẻ thùy đẹp."
+  },
+  {
+    "id": 6,
+    "name": "Sen Đá (Succulents)",
+    "category": "Ban công",
+    "minPpfd": 300.0,
+    "maxPpfd": 800.0,
+    "minDli": 10.0,
+    "maxDli": 22.0,
+    "wateringDays": 10,
+    "tip": "Cần ít nhất 4–6 giờ nắng trực tiếp mỗi ngày để lên màu."
+  },
+  {
+    "id": 7,
+    "name": "Xương Rồng (Cactus)",
+    "category": "Ngoài trời / Ban công",
+    "minPpfd": 450.0,
+    "maxPpfd": 1200.0,
+    "minDli": 14.0,
+    "maxDli": 30.0,
+    "wateringDays": 14,
+    "tip": "Ưa nắng gắt và giá thể thoát nước cực nhanh."
+  },
+  {
+    "id": 8,
+    "name": "Hồng (Persimmon / Cây ăn trái)",
+    "category": "Sân vườn",
+    "minPpfd": 600.0,
+    "maxPpfd": 1800.0,
+    "minDli": 18.0,
+    "maxDli": 35.0,
+    "wateringDays": 3,
+    "tip": "Cần nắng toàn phần (Full Sun) để đậu quả và ngọt trái."
+  },
+  {
+    "id": 9,
+    "name": "Chanh / Tắc (Citrus)",
+    "category": "Ban công / Sân vườn",
+    "minPpfd": 550.0,
+    "maxPpfd": 1600.0,
+    "minDli": 16.0,
+    "maxDli": 32.0,
+    "wateringDays": 3,
+    "tip": "Cần tối thiểu 6–8 tiếng nắng trực tiếp mỗi ngày."
+  },
+  {
+    "id": 10,
+    "name": "Hương Thảo (Rosemary)",
+    "category": "Ban công",
+    "minPpfd": 400.0,
+    "maxPpfd": 1000.0,
+    "minDli": 12.0,
+    "maxDli": 26.0,
+    "wateringDays": 4,
+    "tip": "Cần nắng nhiều và thoáng gió, không chịu úng."
+  },
+  {
+    "id": 11,
+    "name": "Ổi",
+    "category": "Sân vườn",
+    "minPpfd": 300.0,
+    "maxPpfd": 1000.0,
+    "minDli": 20.0,
+    "maxDli": 40.0,
+    "wateringDays": 5,
+    "tip": "Cần nắng nhiều và thoáng gió, không chịu úng."
+  }
+]
